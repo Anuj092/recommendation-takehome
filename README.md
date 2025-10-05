@@ -1,11 +1,4 @@
-# i95dev AI Engineering Intern - Take-Home Assignment
 ## AI-Powered Product Recommendation Engine
-
-### Overview
-
-Welcome to the i95dev AI Engineering Intern take-home assignment! This project is designed to evaluate your skills in working with LLMs, prompt engineering, and full-stack development in an eCommerce context.
-
-Your task is to build a simplified product recommendation system that leverages LLMs to generate personalized recommendations based on user preferences and browsing history. This system should demonstrate your ability to effectively engineer prompts, build APIs, and create a functional frontend interface.
 
 ### Project Requirements
 
@@ -120,61 +113,6 @@ The dataset includes products from categories such as:
 - Implement responsive components that adapt to different screen sizes
 - Use React state management appropriately (useState, useContext, etc.)
 
-### Stretch Goals (Optional)
-
-If you complete the core requirements and want to demonstrate additional skills, consider implementing one or more of these stretch goals:
-
-1. Add user authentication and profile persistence
-2. Implement caching for LLM responses to improve performance
-3. Add filtering and sorting options to the product catalog
-4. Create A/B testing for different prompt strategies
-5. Add unit and/or integration tests
-
-### Evaluation Criteria
-
-Your submission will be evaluated based on:
-
-1. **Prompt Engineering Quality (30%)**
-   - Effectiveness of prompts in generating relevant recommendations
-   - Context handling and optimization
-   - Clarity and usefulness of recommendation explanations
-
-2. **API Design and Implementation (25%)**
-   - RESTful API design and implementation
-   - Error handling and edge cases
-   - Code organization and structure
-
-3. **Frontend Implementation (25%)**
-   - Component architecture and organization
-   - User experience and interface design
-   - State management and data flow
-
-4. **Code Quality (20%)**
-   - Code readability and documentation
-   - Proper use of version control (commit messages, organization)
-   - Error handling and edge cases
-
-### Submission Guidelines
-
-1. **GitHub Repository**
-   - Create a **public** GitHub repository with your implementation
-   - Ensure your repository includes:
-     - Complete source code for both frontend and backend
-     - A comprehensive README with setup instructions
-     - Documentation of your approach, especially for prompt engineering
-
-2. **Deployment (Optional)**
-   - If possible, deploy your application (e.g., Vercel, Netlify, Heroku)
-   - Include the deployed URL in your README
-
-3. **Submission Timeline**
-   - Complete the assignment within 7 days of receiving it
-   - Submit by **replying to the original assessment email** with:
-     - GitHub repository link
-     - Brief overview of your approach (1-2 paragraphs)
-     - Any challenges you faced and how you overcame them
-     - Time spent on the assignment
-
 ### Setup Instructions
 
 #### Backend Setup
@@ -193,19 +131,9 @@ Your submission will be evaluated based on:
 3. Start the development server: `npm start`
 4. The application should open at `http://localhost:3000`
 
-### Notes and Tips
-
-- **API Keys**: Never commit your API keys to GitHub. Use environment variables.
-- **Time Management**: Focus on core functionality first, then enhance if time permits.
-- **Documentation**: Document your approach, especially your prompt engineering strategy.
-- **Code Quality**: Clean, well-organized code is more important than feature quantity.
-- **Questions**: If you have questions, email recruiting@i95dev.com with "Question: AI Intern Take-Home" as the subject.
-
 ### Resources
 
 - [OpenAI API Documentation](https://platform.openai.com/docs/api-reference)
 - [Flask Documentation](https://flask.palletsprojects.com/)
 - [React Documentation](https://reactjs.org/docs/getting-started.html)
 - [Prompt Engineering Guide](https://www.promptingguide.ai/)
-
-We're excited to see your implementation and approach! Good luck!
